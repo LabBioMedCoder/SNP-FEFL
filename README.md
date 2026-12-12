@@ -10,8 +10,8 @@ git clone [https://github.com/LabBioMedCoder/SNP-FEFL.git](https://github.com/La
 cd SNP-FEFL
 pip install -r requirements.txt
 
-python preprocessing/encode_illumina_dosage.py
-python preprocessing/snp_fewshot_pipeline.py
+python dosage.py
+python pipeline.py
 
 python experiment/all.py
 
