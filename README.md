@@ -2,7 +2,7 @@
 
 Official codebase for "SNP-FEFL: Self-Supervised Feature-Enhanced Few-Shot Learning for Identifying Key Disease-Associated SNPs".
 
-> **Note:** Individual-level ADNI genotype and clinical data are controlled-access and cannot be redistributed. Please request access via [ADNI IDA](https://adni.loni.usc.edu) and place the files under `./data/` (or override paths via `config.py` / `SNP_FEFL_DATA_DIR`).
+> **Note:** Individual-level ADNI genotype and clinical data are controlled-access and cannot be redistributed. Please request access via [ADNI IDA](https://adni.loni.usc.edu) and place the files under `./data/`.
 
 
 ```bash
@@ -10,10 +10,10 @@ git clone [https://github.com/LabBioMedCoder/SNP-FEFL.git](https://github.com/La
 cd SNP-FEFL
 pip install -r requirements.txt
 
-python dosage.py
+python encode.py
 python pipeline.py
 
-python experiment/all.py
+python experiments/all.py
 
 @article{ma2026snpfefl,
   title   = {SNP-FEFL: Self-Supervised Feature-Enhanced Few-Shot Learning for Identifying Key Disease-Associated SNPs},
