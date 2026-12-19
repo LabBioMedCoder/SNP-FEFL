@@ -1,27 +1,42 @@
-# SNP-FEFL
+# SNP-FEFL: Self-Supervised Feature-Enhanced Few-Shot Learning for Identifying Key Disease-Associated SNPs
 
-Official codebase for "SNP-FEFL: Self-Supervised Feature-Enhanced Few-Shot Learning for Identifying Key Disease-Associated SNPs".
+Official source code repository for:
 
-> **Note:** Individual-level ADNI genotype and clinical data are controlled-access and cannot be redistributed. Please request access via [ADNI IDA](https://adni.loni.usc.edu) and place the files under `./data/`.
+> **"SNP-FEFL: Self-Supervised Feature-Enhanced Few-Shot Learning for Identifying Key Disease-Associated SNPs"**
+> Shicheng Ma, Guanglei Yu, Wenshou Wu, Haifeng Xu, Xuehua Bi\*, and Linlin Zhang\*
+> Repository: https://github.com/LabBioMedCoder/SNP-FEFL
 
 
-```bash
-git clone [https://github.com/LabBioMedCoder/SNP-FEFL.git](https://github.com/LabBioMedCoder/SNP-FEFL.git)
+## Installation
+
+Create a Python 3.10+ environment and install dependencies:
+
+
+git clone https://github.com/LabBioMedCoder/SNP-FEFL.git
 cd SNP-FEFL
+
 pip install -r requirements.txt
+
 
 python encode.py
 python pipeline.py
+python experiments/audit.py
+python experiments/ablations.py 
+python experiments/phase.py
+python experiments/selection.py
+python experiments/snpmodel.py
 
-python experiments/all.py
 
+
+```bibtex
 @article{ma2026snpfefl,
   title   = {SNP-FEFL: Self-Supervised Feature-Enhanced Few-Shot Learning for Identifying Key Disease-Associated SNPs},
   author  = {Ma, Shicheng and Yu, Guanglei and Wu, Wenshou and Xu, Haifeng and Bi, Xuehua and Zhang, Linlin},
-  journal = {Frontiers in Bioinformatics},
+  journal = {Frontiers in Genetics},
   year    = {2026},
-  note    = {Code available at \url{[https://github.com/LabBioMedCoder/SNP-FEFL](https://github.com/LabBioMedCoder/SNP-FEFL)}}
+  url     = {https://github.com/LabBioMedCoder/SNP-FEFL}
 }
+```
 
 ## License
 
