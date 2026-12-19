@@ -14,17 +14,33 @@ Create a Python 3.10+ environment and install dependencies:
 
 git clone https://github.com/LabBioMedCoder/SNP-FEFL.git
 cd SNP-FEFL
-
+python -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 
 
+##  Encode raw Illumina reports into 0/1/2 dosage CSVs
 python encode.py
+
+##  QC
 python pipeline.py
+
+## Kinship filtering, genome-wide PCA
 python experiments/audit.py
+
+## benchmarks, ablations
 python experiments/ablations.py 
+
+## Ancestry-stratified  and cross-phase transfer tests
 python experiments/phase.py
+
+## stability selection
 python experiments/selection.py
-python experiments/snpmodel.py
+
+## Run core benchmarks, ablations, and SNP selection
+python snpmodel.py
+
+
 
 
 
