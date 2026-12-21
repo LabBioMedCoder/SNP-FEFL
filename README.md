@@ -38,7 +38,7 @@ python experiments/phase.py
 python experiments/selection.py
 
 ## Run core benchmarks, ablations, and SNP selection
-python snpmodel.py
+python experiments/snpmodel.py
 
 
 
