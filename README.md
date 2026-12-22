@@ -63,12 +63,16 @@ Checks how robust the predictions are to ancestry composition and to study-phase
 
 
 ## stability selection
+```
 python experiments/selection.py
+```
+Ranks candidate loci by stability selection. Feature importance is aggregated over many resampled subsets, and SNPs that are consistently selected across resamples are reported as high-confidence candidates, separating them from unstable, exploratory signals.
 
 ## Run core benchmarks, ablations, and SNP selection
+```
 python experiments/snpmodel.py
-
-
+```
+It reproduces the core benchmark comparisons, the ablation studies, and the final SNP prioritization in one run, writing the corresponding metrics tables and figures.
 
 
 
